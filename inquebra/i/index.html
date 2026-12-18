@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>InQuebra · Blindagem de celular</title>
+<meta property="og:title" content="InQuebra · Blindagem de celular">
+<meta property="og:description" content="Você recebeu uma indicação. Toque para falar com a InQuebra no WhatsApp.">
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;background:#0b0f12;color:#fff;font-family:system-ui,sans-serif;text-align:center;padding:24px}img{width:200px}a{background:#2EE07F;color:#06180e;font-weight:700;text-decoration:none;padding:16px 26px;border-radius:14px}</style>
+</head>
+<body>
+<img src="/inquebra/img/logo-branco.png" alt="InQuebra Blindagem de Celular">
+<a id="ir" href="https://wa.me/5541987098485">Falar com a InQuebra no WhatsApp</a>
+<script>
+// link curto da indicação: /inquebra/i/?c=<código>, criado no fim de /inquebra/pesquisa/
+// abre o WhatsApp da InQuebra com a mensagem pronta; o código diz quem indicou
+(function(){
+  var c=(new URLSearchParams(location.search).get("c")||"").toLowerCase();
+  var ok=/^[a-z]{1,10}-[a-z0-9]{4}$/.test(c);
+  var msg="Oi! Vim por indicação"+(ok?" (código "+c+")":"")+" e quero saber mais sobre a blindagem.";
+  var url="https://wa.me/5541987098485?text="+encodeURIComponent(msg);
+  document.getElementById("ir").href=url;
+  location.replace(url);
+})();
+</script>
+</body>
+</html>

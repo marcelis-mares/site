@@ -320,10 +320,8 @@ function linha(cod, desc){
   return [(R.ident||{}).nome||"",(R.ident||{}).whats||"",o("k1"),g("k2"),g("k3"),g("k4"),(R.nps||{}).op??"",(()=>{const v=R.nps||{}; return (v.mot||"")+(v.mot==="Outro"&&v.txt?": "+v.txt:"");})(),cod,desc||""];
 }
 function msgIndicacao(cod){
-  // link abre o WhatsApp da InQuebra (o mesmo do site) já com o nome de quem indicou e o código
-  const quem = ((R.ident||{}).nome||(lerCupom()||{}).nome||"").trim().split(" ")[0];
-  const abre = "Oi! Vim pela indicação"+(quem?" de "+quem:"")+" (código "+cod+") e quero saber mais sobre a blindagem.";
-  const link = "https://wa.me/5541987098485?text="+encodeURIComponent(abre);
+  // link curto: /inquebra/i/ abre o WhatsApp da InQuebra com a mensagem pronta e o código de quem indicou
+  const link = "https://www.maresconsultoria.com.br/inquebra/i/?c="+cod;
   return "Oi! Quero te indicar uma tecnologia que conheci para proteger o vidro e a estrutura de eletrônicos: a BLINDAGEM da InQuebra.\n\n"
     + "É uma tecnologia inovadora que protege o vidro e a estrutura de celulares, tablets e smartwatches contra riscos e impactos. NÃO É PELÍCULA: é aplicada direto no aparelho, não muda o toque nem o visual e fica pronta na hora, no quiosque do ParkShopping Barigüi.\n\n"
     + (EM_BLACK ? "Até "+ATE+" eles estão com até R$ 100 OFF na Black.\n\n" : "")
